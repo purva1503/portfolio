@@ -10,10 +10,10 @@ const skills = [
 
 export default function Skills() {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-white dark:bg-gray-900">
       {/* Heading */}
       <motion.h2
-        className="text-3xl font-bold text-center"
+        className="text-3xl font-bold text-center text-gray-900 dark:text-white"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
@@ -22,17 +22,8 @@ export default function Skills() {
         Skills
       </motion.h2>
 
-      {/* Accent line */}
-      <motion.div
-        className="w-20 h-1 bg-cyan-500 mx-auto mt-3 rounded-full"
-        initial={{ scaleX: 0 }}
-        whileInView={{ scaleX: 1 }}
-        transition={{ duration: 0.4 }}
-        viewport={{ once: true }}
-      />
-
       {/* Subtext */}
-      <p className="text-center text-gray-600 mt-4 mb-12 max-w-xl mx-auto">
+      <p className="text-center text-gray-600 dark:text-gray-300 mt-4 mb-12 max-w-xl mx-auto">
         Technologies I use to build modern, responsive web applications
       </p>
 
@@ -42,11 +33,12 @@ export default function Skills() {
           <motion.div
             key={skill}
             className="
-              border rounded-xl
+              border border-gray-200 dark:border-gray-700
+              rounded-xl
               py-4 text-center
               font-medium
-              text-gray-700
-              bg-white
+              text-gray-700 dark:text-gray-200
+              bg-white dark:bg-gray-800
               cursor-default
             "
             initial={{ opacity: 0, y: 20 }}
